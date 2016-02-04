@@ -1,4 +1,3 @@
-# Syntax
 The **syntax** of Scripti is very simple. Here you can see a simple command line: 
 
     me.color:0;15
