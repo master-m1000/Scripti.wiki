@@ -1,4 +1,5 @@
 - [Home](https://github.com/master-m1000/Scripti/wiki)
+- [Syntax](Syntax)
 - Commands
     - [me](me)
         - [clear](me.clear)
