@@ -1,0 +1,1 @@
+With the group ``me`` refers directly to the interpreter. E.g. you can [write text](me.write) or clear the window.
