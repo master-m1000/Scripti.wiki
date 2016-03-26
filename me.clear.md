@@ -1,6 +1,6 @@
 | Info         |                        |
 |--------------|------------------------|
-| Description: | Clears the interpreter |
+| Description: | Clear the interpreter |
 | Group:       | `me`                   |
 | Command:     | `clear`                |
 | Argument 1:  | -                      |
