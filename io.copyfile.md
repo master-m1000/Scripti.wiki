@@ -1,6 +1,6 @@
 | Info         |                                                     |
 |--------------|-----------------------------------------------------|
-| Description: |                                                     |
+| Description: | Copy a file                                         |
 | Group:       | `io`                                                |
 | Command:     | `copyfile`                                          |
 | Argument 1:  | Path of the old file                                |
