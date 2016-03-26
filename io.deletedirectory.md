@@ -8,3 +8,6 @@
 | Argument 3:  | -                                                    |
 | Argument 4:  | -                                                    |
 | Argument 5:  | -                                                    |
+
+## Warning
+The files and directories will be deleted immediately. They will NOT moved into the Recycle Bin!
