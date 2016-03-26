@@ -1,6 +1,6 @@
 | Info         |                   |
 |--------------|-------------------|
-| Description: | Shows the license |
+| Description: | Show the license  |
 | Group:       | `me`              |
 | Command:     | `license`         |
 | Argument 1:  | -                 |
