@@ -1,6 +1,6 @@
 | Info         |                                                     |
 |--------------|-----------------------------------------------------|
-| Description: | Moves a file                                        |
+| Description: | Move a file                                         |
 | Group:       | `io`                                                |
 | Command:     | `movefile`                                          |
 | Argument 1:  | Path of the old file                                |
