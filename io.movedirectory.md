@@ -1,6 +1,6 @@
 | Info         |                                                     |
 |--------------|-----------------------------------------------------|
-| Description: | Move a directory                                   |
+| Description: | Move a directory with all files and subdirectories  |
 | Group:       | `io`                                                |
 | Command:     | `movedirectory`                                     |
 | Argument 1:  | Path of the old directory                           |
