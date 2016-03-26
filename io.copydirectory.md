@@ -1,6 +1,6 @@
 | Info         |                                                     |
 |--------------|-----------------------------------------------------|
-| Description: |                                                     |
+| Description: | Copy a directory with all files and subdirectories  |
 | Group:       | `io`                                                |
 | Command:     | `copydirectory`                                     |
 | Argument 1:  | Path of the old directory                           |
