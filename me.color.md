@@ -1,6 +1,6 @@
 | Info         |                                   |
 |--------------|-----------------------------------|
-| Description: | Sets the color of the interpreter |
+| Description: | Set the color of the interpreter  |
 | Group:       | `me`                              |
 | Command:     | `color`                           |
 | Argument 1:  | Backcolor                         |
