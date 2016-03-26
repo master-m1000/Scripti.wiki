@@ -1,8 +1,8 @@
 | Info         |                                   |
 |--------------|-----------------------------------|
 | Description: | Sets the color of the interpreter |
-| Group:       | me                                |
-| Command:     | color                             |
+| Group:       | `me`                              |
+| Command:     | `color`                           |
 | Argument 1:  | Backcolor                         |
 | Argument 2:  | Forecolor                         |
 | Argument 3:  | -                                 |
