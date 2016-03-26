@@ -1,6 +1,6 @@
 | Info         |                                                     |
 |--------------|-----------------------------------------------------|
-| Description: | Moves a directory                                   |
+| Description: | Move a directory                                   |
 | Group:       | `io`                                                |
 | Command:     | `movedirectory`                                     |
 | Argument 1:  | Path of the old directory                           |
