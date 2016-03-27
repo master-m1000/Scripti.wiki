@@ -12,7 +12,7 @@ Not every command needs five arguments. If you need less, just ignore the other 
 
     io.copyfile:C:\doc.txt;D:\;false
 
-This command copies the file `C:\doc.txt` to `D:\` and doesn't override the file if it already exist.
+This command copies the file `C:\doc.txt` to `D:\` and asks if the file already exist to overwrite it.
 
 ## No argument
 There are also commands wich don't need any arguments, like:
